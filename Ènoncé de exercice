@@ -1,0 +1,20 @@
+Énoncé: Refroidissement d’un conteneur de vaccins en zone saharienne
+On considère un système frigorifique idéal (cycle inverse de Carnot) utilisé pour maintenir un conteneur médical à température contrôlée sous un fort ensoleillement. Le groupe froid échange de la chaleur entre deux sources thermiques :
+Source chaude (air ambiant) : T_c = 323 K (soit 50 C).
+Source froide (enceinte de stockage) : T_f = 277 K (soit 4 C).
+Chaleur extraite par cycle : Q_f = 4200 J  pour compenser les infiltrations thermiques à travers l’isolant.
+1. Travail demandé:
+2.    Calculer le coefficient de performance (COP) idéal du système frigorifique.
+3.    Calculer le travail (énergie électrique idéale) W nécessaire pour extraire cette chaleur.
+4.    Déterminer la chaleur Q_C rejetée vers l'air extérieur.
+5.    Écrire un programme Python structuré en programmation orientée objet (POO) (par exemple une classe RefrigerateurCarnot) pour effectuer ces calculs, vérifier la validité des températures (T_c > T_f > 0) et afficher les résultats.
+6.Formules utilisées:
+   Coefficient de performance frigorifique : COP = T_f/T_c-T_f.
+   Travail consommé : W = Q_f/COP.
+  Chaleur rejetée vers la source chaude (en valeur absolue, par conservation de l'énergie) : Q_c = Q_f+W.
+
+  Résultats:
+ COP: = 6.02(soit environ (602.17%) d’efficacité frigorifique idéale).
+ Travail consommé (W) := 697.47 J.
+ Chaleur rejetée (Q_c) : 4897.47 J.
+ 
